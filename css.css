@@ -1,0 +1,142 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    margin: 0;
+    display: flex;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif;
+    background-image:
+        linear-gradient(
+            to bottom,
+            #c3cef8 50%,
+            #9ff5c6 50%
+        );
+}
+
+main{
+    width: 700px;
+    height: max-content;
+    min-height: 300px;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 30px 50px slategrey;
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+main form{
+    border: 1.5px solid black;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 30px;
+}
+main form input,
+main form button{
+    border: none;
+    padding:10px;
+    background-color: transparent;
+    outline: none;
+}
+
+main form input{
+    padding-right: 350px;
+}
+
+main form button{
+    padding-left: 20px;
+    background-color: #d577e4;
+    border-radius: 20px;
+}
+
+main form i{
+    opacity: 0.9;
+}
+
+main .result{
+    padding-top: 20px;
+    text-align: center;
+}
+
+main .result .name{
+    font-weight: bold;
+    font-size: large;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+main .temp img{
+    width: 150px;
+    filter: drop-shadow(
+        0 10px 50px black
+    );
+}
+
+main .temp figcaption{
+    font-size: 2.5em ;
+    color: #070783;
+}
+
+main .desc{
+    padding: 10px 0 30px;
+}
+
+main ul{
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+ main li{
+    background-color:#77a7d6 ;
+    color: white;
+    border-radius: 10px;
+    padding: 20px 10px;
+    background-image: linear-gradient(
+        to bottom,
+        transparent 50%,
+        #0003 50%
+    );
+    font-weight: bold;
+    font-size: smaller;
+ }
+
+ main li i{
+    font-size: 2em;
+    display: block!important;
+    margin: 20px 70px;
+ }
+ main li:nth-child(2){
+    background-color:#f5c5be ;
+ }
+ main li:nth-child(3){
+    background-color:#b8d773;
+ }
+
+ main.error{
+    animation: errorEffect 0.3s linear 1;
+ }
+
+@keyframes errorEffect{
+    0%{
+        transform: translate(10px,5px);
+    }
+    25%{
+        transform: translate(-5px,0);
+    }
+    50%{
+        transform: translate(8px,2px);
+    }
+    75%{
+        transform: translate(-2px,5px);
+    }
+    100%{
+        transform: translate(0,0);
+    }
+}
